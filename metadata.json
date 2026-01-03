@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 2026 Pony Run",
+  "description": "A fire-themed infinite runner game where a pony jumps through 2026-shaped fire circles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
